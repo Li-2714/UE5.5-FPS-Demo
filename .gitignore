@@ -1,0 +1,83 @@
+# ============================================
+# UE5项目.gitignore文件
+# 适用于开局一课大作业项目
+# ============================================
+
+# UE5自动生成的临时文件和编译文件
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+Content/IBFPSStarterPack
+Content/StarterContent
+Content/Collections
+Content/Developers
+
+# Visual Studio相关文件
+.vs/
+*.sln
+*.suo
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# 数据库和调试文件
+*.opendb
+*.db
+*.VC.db
+*.idb
+*.pdb
+*.ilk
+*.meta
+
+# 日志文件
+*.log
+*.Backup.*
+
+# 编译生成文件
+*.obj
+*.pch
+*.exp
+*.lib
+
+# 可执行文件
+*.exe
+*.dll
+
+# ============================================
+# 特别注意：UE5资源文件处理
+# ============================================
+
+# 如果你上传小型的蓝图文件，可以保留下面两行
+# 如果你不上传任何.uasset文件，就取消注释下面两行
+
+# 阻止所有uasset和umap文件（安全起见）
+# *.uasset
+# *.umap
+
+# 或者只阻止大的资源文件（更灵活）
+# 在文件名前加!表示例外，可以上传特定的蓝图
+
+# Content/Blueprints/Weapons/*.uasset  # 可以上传武器蓝图
+# !Content/Blueprints/Weapons/BaseWeapon_BP.uasset
+# !Content/Blueprints/Weapons/Rifle_A_BP.uasset
+# !Content/Blueprints/Weapons/Rifle_B_BP.uasset
+# !Content/Blueprints/Weapons/Pistol_A_BP.uasset
+# !Content/Blueprints/Weapons/Pistol_B_BP.uasset
+
+# ============================================
+# 系统文件和临时文件
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 备份文件
+*~
+*.bak
+*.tmp
+
+# 个人配置文件（不要上传）
+*.userprefs
